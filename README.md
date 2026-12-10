@@ -2,7 +2,7 @@
 
 # Olá 👋, eu sou Mariana Braga
 
-<em>O caminho pode não ser fácil agora, mas valerá a pena quando você chegar lá!</em>
+<em>Construindo base sólida em lógica, dados e desenvolvimento de sistemas — um passo de cada vez.</em>
 
 ---
 
@@ -10,20 +10,18 @@
 
 ### 💻 Sobre mim
 
-- 🎓 Estudante de **Análise e Desenvolvimento de Sistemas** no **IFSP**
-- 😍 Serei uma futura Programadora
-- 🚀 Sou apaixonada pela area de programação e tecnologia
-- 🔍 Procuro sempre aprender e me aperfeiçoar
-- 🎮 Curto bastante jogar videogame
+- 🎓 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** no **IFSP Campus Bragança Paulista**
+- 🤖 Buscando conhecimento em **IA para automação** — explorando como automatizar processos e ganhar eficiência com código
+- 🛠️ Com foco em desenvolver **vários projetos práticos**, consolidando lógica, manipulação de dados e interfaces
+- 🔍 Em constante evolução — estudando estruturação de sistemas, interfaces e boas práticas
+- 🎮 Nas horas vagas, curto bastante jogar videogame
 
-### 🧰 Linguagens e Tecnologias
+### 🧰 Tecnologias e Ferramentas
+
 <div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" height="45" alt="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="45" height="45" alt="C" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" height="45" alt="HTML5" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45" height="45" alt="CSS3" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" height="45" alt="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="45" height="45" alt="C" />
-
-  <img width="220" height="176" alt="68747470733a2f2f6d656469612e74656e6f722e636f6d2f696d616765732f38346666336466323233393739376163373133353335353863343430316634342f74656e6f722e676966" src="https://github.com/user-attachments/assets/38858c32-d23e-4175-8ac4-bd63ea184cb3" />
-
 </div>
